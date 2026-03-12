@@ -28,4 +28,14 @@ export default {
 
 <style>
 /* acá van los estilos */
+button {
+  background-color: lightcoral;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: rgb(127, 67, 67);
+}
 </style>

@@ -1,26 +1,31 @@
+<!-- Single File Component -->
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <!-- acá va el Html -->
+  <main>
+    <h1>Hola Vue</h1>
+    <h2>El contador está en: <span>{{ contador }}</span> </h2>
+    <button v-on:click="aumentar">Aumentar</button>
+  </main>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
-
+// acá va la lógica
 export default {
   name: 'App',
-  components: {
-    HelloWorld
+  // lo que haya dentro de data serán variables reactivas. Vue escuchará cambios y los mostrará en el template automáticamente
+  data() {
+    return {
+      contador: 0
+    }
+  },
+  methods: {
+    aumentar() {
+      this.contador++
+    }
   }
 }
 </script>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
-}
+/* acá van los estilos */
 </style>
